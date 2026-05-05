@@ -1,0 +1,3 @@
+@using BlazorClient.Models
+<div class="grid">@foreach(var p in Products){<ProductCard Product="p" />}</div>
+@code{[Parameter] public IReadOnlyCollection<ProductDto> Products { get; set; } = [];}

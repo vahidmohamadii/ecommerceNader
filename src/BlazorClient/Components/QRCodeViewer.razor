@@ -1,0 +1,2 @@
+@if(ProductId!=Guid.Empty){<img src="@($"http://localhost:5000/api/products/{ProductId}/qrcode")" style="max-width:180px" /><br/><a href="@($"http://localhost:5000/api/products/{ProductId}/qrcode/download")">Download QR</a>}
+@code{[Parameter] public Guid ProductId { get; set; }}

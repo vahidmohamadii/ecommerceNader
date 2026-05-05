@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info:
+  title: EcommerceNader API
+  version: 1.0.0
+  description: Multi-vendor e-commerce API contracts.
+paths:
+  /api/products:
+    get:
+      summary: List products
+      parameters:
+        - in: query
+          name: pageNumber
+          schema: { type: integer, minimum: 1 }
+      responses:
+        '200': { description: Success }
+    post:
+      summary: Create product
+      security: [ { bearerAuth: [] } ]
+      responses:
+        '200': { description: Created }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

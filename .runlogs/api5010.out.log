@@ -1,0 +1,88 @@
+Using launch settings from src\API\Properties\launchSettings.json...
+[19:59:21 INF] Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT 1
+[19:59:21 INF] Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+[19:59:21 INF] Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT 1
+[19:59:21 INF] Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+[19:59:21 INF] Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+[19:59:21 INF] No migrations were applied. The database is already up to date.
+[19:59:21 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Roles] AS [r]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+[19:59:21 INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 450), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Guid), @p5='?' (DbType = DateTime2), @p6='?' (Size = 450), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Guid), @p9='?' (DbType = DateTime2), @p10='?' (Size = 450), @p11='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Roles] ([Id], [CreatedAtUtc], [Name], [UpdatedAtUtc])
+VALUES (@p0, @p1, @p2, @p3),
+(@p4, @p5, @p6, @p7),
+(@p8, @p9, @p10, @p11);
+[19:59:21 INF] User profile is available. Using 'C:\Users\v.mohamadi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[19:59:21 INF] Now listening on: http://localhost:5010
+[19:59:21 INF] Application started. Press Ctrl+C to shut down.
+[19:59:21 INF] Hosting environment: Development
+[19:59:21 INF] Content root path: C:\Users\v.mohamadi\Downloads\ecommerceNader\src\API
+[19:59:26 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger - null null
+[19:59:26 INF] HTTP GET /swagger responded 301 in 5.2071 ms
+[19:59:26 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger - 301 0 null 17.1561ms
+[19:59:26 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+[19:59:26 INF] HTTP GET /swagger/index.html responded 200 in 22.4511 ms
+[19:59:26 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 22.8894ms
+[19:59:35 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger - null null
+[19:59:35 INF] HTTP GET /swagger responded 301 in 0.5970 ms
+[19:59:35 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger - 301 0 null 10.7345ms
+[19:59:35 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+[19:59:35 INF] HTTP GET /swagger/index.html responded 200 in 0.2904 ms
+[19:59:35 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 0.6511ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger - null null
+[20:00:01 INF] HTTP GET /swagger responded 301 in 0.0829 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger - 301 0 null 9.6068ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+[20:00:01 INF] HTTP GET /swagger/index.html responded 200 in 0.2388 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 0.6557ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - null null
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+[20:00:01 INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[20:00:01 INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[20:00:01 INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[20:00:01 INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 10.8331 ms
+[20:00:01 INF] HTTP GET /swagger/swagger-ui.css responded 200 in 11.6155 ms
+[20:00:01 INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 11.3821 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - 200 144929 text/css 12.8024ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 11.8031ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 12.2779ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+[20:00:01 INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[20:00:01 INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 1.2379 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 2.0471ms
+[20:00:01 INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[20:00:01 INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 3.0490 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 3.6387ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/favicon-16x16.png - null null
+[20:00:01 INF] Sending file. Request path: '/favicon-16x16.png'. Physical path: 'N/A'
+[20:00:01 INF] HTTP GET /swagger/favicon-16x16.png responded 200 in 0.4399 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/favicon-16x16.png - 200 665 image/png 1.0782ms
+[20:00:01 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+[20:00:01 INF] HTTP GET /swagger/v1/swagger.json responded 200 in 61.8791 ms
+[20:00:01 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 62.6081ms
+[09:21:57 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+[09:21:57 INF] HTTP GET /swagger/index.html responded 200 in 0.3012 ms
+[09:21:57 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 13.3324ms
+[09:21:57 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+[09:21:57 INF] Sending ["bytes 1048576-1061535/1061536"] of file /swagger-ui-bundle.js
+[09:21:57 INF] HTTP GET /swagger/swagger-ui-bundle.js responded 206 in 6.5932 ms
+[09:21:57 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 206 12960 text/javascript 7.5806ms
+[09:21:57 INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+[09:21:58 INF] HTTP GET /swagger/v1/swagger.json responded 200 in 25.5044 ms
+[09:21:58 INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.1957ms

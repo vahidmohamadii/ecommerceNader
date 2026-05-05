@@ -1,0 +1,2 @@
+<input class="search" @bind="term" placeholder="Search products" /><button @onclick="Search">Search</button>
+@code{private string term=""; [Parameter] public EventCallback<string> OnSearch { get; set; } async Task Search()=>await OnSearch.InvokeAsync(term);}

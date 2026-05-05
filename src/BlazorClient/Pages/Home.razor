@@ -1,0 +1,6 @@
+@page "/"
+@inject BlazorClient.Services.ApiClient Api
+<AppHeader OnSearch="Search" />
+<CategoryMenu />
+@if(products is null){<p>Loading...</p>} else {<ProductGrid Products="products" />}
+@code{private IReadOnlyCollection<BlazorClient.Models.ProductDto>? products; protected override async Task OnInitializedAsync(){products=(await Api.GetProductsAsync())?.Items;} private async Task Search(string q){products=(await Api.GetProductsAsync(q))?.Items;}}

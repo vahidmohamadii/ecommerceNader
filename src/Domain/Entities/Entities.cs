@@ -1,0 +1,18 @@
+using Domain.Common;
+namespace Domain.Entities;
+public class User : BaseEntity { public string FullName { get; set; } = string.Empty; public string Email { get; set; } = string.Empty; public string PasswordHash { get; set; } = string.Empty; public ICollection<UserRole> UserRoles { get; set; } = new List<UserRole>(); }
+public class Role : BaseEntity { public string Name { get; set; } = string.Empty; }
+public class UserRole : BaseEntity { public Guid UserId { get; set; } public User User { get; set; } = null!; public Guid RoleId { get; set; } public Role Role { get; set; } = null!; }
+public class Category : BaseEntity { public string Name { get; set; } = string.Empty; }
+public class Brand : BaseEntity { public string Name { get; set; } = string.Empty; }
+public class Product : BaseEntity { public string Name { get; set; } = string.Empty; public string Description { get; set; } = string.Empty; public decimal Price { get; set; } public string ExternalInfoUrl { get; set; } = string.Empty; public Guid SellerId { get; set; } public User Seller { get; set; } = null!; public Guid CategoryId { get; set; } public Category Category { get; set; } = null!; public Guid BrandId { get; set; } public Brand Brand { get; set; } = null!; public ICollection<ProductImage> Images { get; set; } = new List<ProductImage>(); public ProductQrCode? ProductQrCode { get; set; } }
+public class ProductImage : BaseEntity { public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public string ImageUrl { get; set; } = string.Empty; }
+public class ProductVariant : BaseEntity { public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public string Name { get; set; } = string.Empty; public string Value { get; set; } = string.Empty; }
+public class Inventory : BaseEntity { public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public int Quantity { get; set; } }
+public class Cart : BaseEntity { public Guid CustomerId { get; set; } public User Customer { get; set; } = null!; public ICollection<CartItem> Items { get; set; } = new List<CartItem>(); }
+public class CartItem : BaseEntity { public Guid CartId { get; set; } public Cart Cart { get; set; } = null!; public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public int Quantity { get; set; } }
+public class Order : BaseEntity { public Guid CustomerId { get; set; } public User Customer { get; set; } = null!; public decimal TotalAmount { get; set; } public string Status { get; set; } = "Pending"; public ICollection<OrderItem> Items { get; set; } = new List<OrderItem>(); }
+public class OrderItem : BaseEntity { public Guid OrderId { get; set; } public Order Order { get; set; } = null!; public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public int Quantity { get; set; } public decimal UnitPrice { get; set; } }
+public class Payment : BaseEntity { public Guid OrderId { get; set; } public Order Order { get; set; } = null!; public decimal Amount { get; set; } public string Status { get; set; } = "Pending"; public string ProviderRef { get; set; } = string.Empty; }
+public class Review : BaseEntity { public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public Guid CustomerId { get; set; } public User Customer { get; set; } = null!; public int Rating { get; set; } public string Comment { get; set; } = string.Empty; }
+public class ProductQrCode : BaseEntity { public Guid ProductId { get; set; } public Product Product { get; set; } = null!; public byte[] QrCodePng { get; set; } = Array.Empty<byte>(); }

@@ -1,0 +1,3 @@
+@using BlazorClient.Models
+<div class="card"><img src="https://picsum.photos/seed/@Product.Id/300/200" /><h4>@Product.Name</h4><p>@Product.Price.ToString("C")</p><a href="/products/@Product.Id">View</a></div>
+@code{[Parameter,EditorRequired] public ProductDto Product { get; set; } = default!;}

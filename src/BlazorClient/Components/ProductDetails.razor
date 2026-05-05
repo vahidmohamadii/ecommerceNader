@@ -1,0 +1,2 @@
+@if(Product is null){<p>Loading...</p>} else {<article><h1>@Product.Name</h1><p>@Product.Description</p><p>@Product.Price.ToString("C")</p><QRCodeViewer ProductId="Product.Id" /></article>}
+@code{[Parameter] public BlazorClient.Models.ProductDto? Product { get; set; }}

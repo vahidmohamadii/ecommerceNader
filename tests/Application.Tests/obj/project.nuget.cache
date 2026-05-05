@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "dgSpecHash": "DRAR5wMqzhk=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\v.mohamadi\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\v.mohamadi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\v.mohamadi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://repo.jibimo.dev/repository/nuget-group/index.json.\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (repo.jibimo.dev:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.",
+      "projectPath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "filePath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://repo.jibimo.dev/repository/nuget-group/index.json.\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (repo.jibimo.dev:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.",
+      "projectPath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "filePath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://repo.jibimo.dev/repository/nuget-group/index.json.",
+      "projectPath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\v.mohamadi\\Downloads\\ecommerceNader\\tests\\Application.Tests\\Application.Tests.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

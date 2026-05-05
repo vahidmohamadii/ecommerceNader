@@ -1,0 +1,4 @@
+@page "/products/{Id:guid}"
+@inject BlazorClient.Services.ApiClient Api
+<ProductDetails Product="product" />
+@code{[Parameter] public Guid Id { get; set; } private BlazorClient.Models.ProductDto? product; protected override async Task OnParametersSetAsync(){product=await Api.GetProductAsync(Id);} }

@@ -1,0 +1,10 @@
+2026-05-05 09:21:57.863 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+2026-05-05 09:21:57.876 +03:30 [INF] HTTP GET /swagger/index.html responded 200 in 0.3012 ms
+2026-05-05 09:21:57.876 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 13.3324ms
+2026-05-05 09:21:57.947 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+2026-05-05 09:21:57.953 +03:30 [INF] Sending ["bytes 1048576-1061535/1061536"] of file /swagger-ui-bundle.js
+2026-05-05 09:21:57.955 +03:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 206 in 6.5932 ms
+2026-05-05 09:21:57.955 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 206 12960 text/javascript 7.5806ms
+2026-05-05 09:21:57.997 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-05-05 09:21:58.023 +03:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 25.5044 ms
+2026-05-05 09:21:58.024 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.1957ms
